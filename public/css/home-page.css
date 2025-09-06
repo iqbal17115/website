@@ -1,0 +1,50 @@
+.address-section {
+    background-color: #f9f9f9;
+    padding: 0px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h3 {
+    font-size: 36px;
+    color: #333;
+}
+
+.section-title p {
+    font-size: 18px;
+    color: #777;
+}
+
+.address-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    height: 100%;
+}
+
+.address-item h4 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.address-item p {
+    font-size: 16px;
+    color: #777;
+}
+
+.address-item {
+    transition: transform 0.3s ease-in-out;
+}
+
+.address-item:hover {
+    transform: scale(1.05);
+}
+.main-banner-inner-box {
+    max-width: 88%;
+}

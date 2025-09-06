@@ -1,0 +1,508 @@
+.submenu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  }
+  
+  .submenu li {
+    white-space: nowrap;
+    margin-top: 5px;
+    border: none;
+    border-top: 1px solid #ddd;
+    width: 100%;
+  }
+
+  .nav li:hover .submenu {
+    display: block;
+  }
+
+.details-snippet1 {
+  color: #585656;
+}
+
+/* Main text uses this styling and color */
+.details-snippet1 .theme-text {
+  color: purple;
+  font-weight: bold;
+}
+
+.details-snippet1 .mini-preview img {
+  border: 1px solid #585656;
+  border: 1px solid purple;
+  margin-bottom: 8px;
+}
+
+.details-snippet1 .title {
+  color: #464343;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.details-snippet1 .price {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.details-snippet1 .original-price {
+  font-weight: normal;
+  font-size: 20px;
+}
+
+.brief-description {
+  /* color: #585656; */
+  color: #464343;
+}
+
+
+.select-colors .color {
+  display: inline-block;
+  border: 1px solid grey;
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  margin-right: 5px;
+  background-color: black;
+}
+
+.select-colors .color.red {
+  background-color: red;
+}
+
+.select-colors .color.silver {
+  background-color: silver;
+}
+
+.select-colors .color.black {
+  background-color: black;
+}
+
+
+
+.addBtn {
+  background-color: purple;
+  color: white;
+  text-transform: uppercase;
+}
+
+.addBtn:hover {
+  background-color: #500150;
+  color: white;
+}
+
+
+.related-heading {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  /* color: #464343; */
+}
+
+.details-snippet1 .related-title {
+  color: #464343;
+  font-weight: bold;
+}
+
+.details-snippet1 .related-price {
+  color: #464343;
+  font-weight: bold;
+}
+
+
+
+.additional-details .nav-link {
+  border: none;
+  color: #464343;
+}
+
+.additional-details .nav-link.active {
+  background-color: white;
+  color: #464343;
+  border: none;
+  border-bottom: 4px solid purple;
+}
+
+.product-image-wrapper {
+  width: 100%;
+  /* height: 500px;  */
+  overflow: hidden;
+  /* position: relative; */
+}
+
+.product-image-wrapper img {
+  transition: transform 0.3s ease;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+  max-width: none;
+}
+
+.product-image-wrapper.zoom img {
+  cursor: move;
+  transform: scale(2); /* Adjust the scale as needed */
+}
+
+@media (max-width: 768px) { /* Adjust the width as needed for your breakpoints */
+  .hide-on-mobile {
+      display: none;
+  }
+}
+
+/* Basic styling for the panel */
+.panel {
+  border: 1px solid #e0e0e0;
+  border-radius: 0.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Panel heading styles */
+.panel-heading {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Navigation tabs styling */
+.nav-tabs {
+  border-bottom: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Individual tab item */
+.nav-item {
+  margin: 0.5rem;
+}
+
+.nav-link {
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link.active {
+  color: #fe3f40 !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Basic styling for carousel items */
+.carousel-inner {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+/* Ensure that items are displayed properly based on screen size */
+.carousel-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.subcategory-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+
+
+/* Styling for subcategory item */
+.subcategory-item {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Styling for subcategory content */
+.subcategory-content {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+  background-color: #ffffff;
+  position: relative;
+}
+
+/* Hover effect for subcategory content */
+.subcategory-content:hover {
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling for image wrapper */
+.subcategory-image-wrapper {
+  position: relative;
+}
+
+/* Styling for subcategory image */
+.subcategory-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.subcategory-content:hover .subcategory-image {
+  transform: scale(1.1);
+}
+
+/* Overlay styling */
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+  text-align: center;
+}
+
+.subcategory-content:hover .image-overlay {
+  opacity: 1;
+}
+
+/* Overlay content styling */
+.overlay-content {
+  color: #ffffff;
+}
+
+.overlay-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.btn-outline-light {
+  border-color: #ffffff;
+  color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
+/* Carousel controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .carousel-inner {
+    height: 300px; /* Adjust height for mobile view */
+  }
+
+  .carousel-item {
+    height: 100%;
+  }
+
+  .subcategory-item {
+    flex: 1 0 100%; /* Show one item per slide on mobile */
+  }
+
+  .btn-outline-primary {
+    font-size: 0.875rem;
+    padding: 0.25rem 0.75rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .carousel-inner {
+    height: auto;
+  }
+
+  .carousel-item {
+    height: auto;
+  }
+
+  .subcategory-item {
+    flex: 1 0 25%; /* Show up to 4 items per slide on larger screens */
+  }
+}
+
+/* Card container */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Image wrapper */
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Main image */
+.image-main {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.5s;
+}
+
+/* Hover image */
+.image-hover {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+/* Show hover image on hover */
+.product-card:hover .image-hover {
+  opacity: 1;
+}
+
+.product-card:hover .image-main {
+  opacity: 0;
+}
+
+/* Card footer */
+.card-footer {
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.card-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+/* Start Home Page Sliders */
+/* Carousel container */
+.carousel {
+  overflow: hidden;
+  position: relative;
+}
+
+/* Wrapper for sliding effect */
+.wrapper {
+  /* display: flex;
+  animation: roll 25s linear infinite; */
+  /* Reverse the flex direction to make it scroll from right to left */
+  /* flex-direction: row; */
+}
+
+/* Keyframes for continuous scrolling */
+@keyframes roll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* Subcategory item styling */
+.subcategory-item {
+  /* flex: 0 0 25%;  */
+  /* max-width: 30%;
+  box-sizing: border-box;
+  padding: 10px; */
+}
+
+/* Responsive adjustments */
+@media (max-width: 575.98px) {
+  .aasubcategory-item {
+    flex: 0 0 100%; /* Show 1 item per slide on mobile */
+    max-width: 100%;
+  }
+}
+
+/* Ensure images scale properly */
+.subcategory-image {
+  width: 100%;
+  height: 300px;
+}
+
+.subcategory-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.subcategory-image-wrapper {
+  position: relative;
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+  text-align: center;
+}
+
+.subcategory-item:hover .image-overlay {
+  opacity: 1;
+}
+
+.overlay-content {
+  color: #fff;
+}
+
+.overlay-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.btn-outline-light {
+  border-color: #fff;
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+/* End Home Page Sliders */
